@@ -6,6 +6,7 @@ http://www.sharetechnote.com/
 https://developer.qualcomm.com/download/software
 
 # Multi Cell - Measurement in LTE 
+- http://sharetechnote.com/html/PowerControl_LTE.html
 - http://sharetechnote.com/html/Handbook_LTE_MultiCell_Measurement_LTE.html
 
 - https://redmine.replicant.us/projects/replicant/wiki/Samsung-RIL
