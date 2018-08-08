@@ -19,3 +19,7 @@ https://developer.qualcomm.com/download/software
 # Visualisation
 - https://github.com/apache/incubator-superset
 - https://github.com/getredash/redash
+
+# Developer Guide
+- LTE PHY Protocol Stack
+- http://azcom.it/index.php/products/software-ipr/lte-ue-phy-protocol-stack/
