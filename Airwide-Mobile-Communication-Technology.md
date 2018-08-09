@@ -21,5 +21,7 @@ https://developer.qualcomm.com/download/software
 - https://github.com/getredash/redash
 
 # Developer Guide
-- LTE PHY Protocol Stack
-- http://azcom.it/index.php/products/software-ipr/lte-ue-phy-protocol-stack/
+- http://sharetechnote.com/html/BasicProcedures_LTE_Index.html
+- http://sharetechnote.com/html/RF_Measurement_LTE.html
+- http://sharetechnote.com/html/PowerControl_LTE.html
+- http://sharetechnote.com/html/Handbook_LTE_MultiCell_Measurement_LTE.html#Example2
